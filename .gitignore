@@ -1,0 +1,11 @@
+# Virtual Environments
+venv/
+.venv/
+
+# Local Log Files
+*.log
+database_audit.log
+
+# Python cache
+__pycache__/
+*.pyc
